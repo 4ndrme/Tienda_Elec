@@ -4,7 +4,7 @@ Una aplicación de consola ligera desarrollada en Java para administrar el inven
 
 ## 🚀 Funcionalidades Principales
 
-El sistema opera a través de un menú en bucle que ofrece las siguientes operaciones:
+El sistema opera a través de un menú interactivo que ofrece las siguientes operaciones:
 
 *   **Gestión de Categorías:** 
     *   Crear nuevas categorías.
@@ -14,14 +14,14 @@ El sistema opera a través de un menú en bucle que ofrece las siguientes operac
     *   Eliminar productos del inventario.
 *   **Visualización de Inventario:** 
     *   Muestra el catálogo completo organizado, detallando el stock disponible y el precio unitario de cada artículo.
-*   **Búsqueda Inteligente (Flexible):**
+*   **Búsqueda en todon el inventario:**
     *   **Buscar Productos:** Permite encontrar un producto en todo el inventario ingresando solo una parte de su nombre. Es insensible a mayúsculas y minúsculas.
     *   **Explorar por Categoría:** Permite buscar una categoría (usando coincidencias parciales de texto) y lista automáticamente todos los productos registrados dentro de ella.
 
 
 ## 💻 Instalación y Uso
 
-1. Clona este repositorio en su máquina local.
+1. Clonar este repositorio en su máquina local.
 2. Abrir el proyecto en el entorno de desarrollo integrado (IDE) preferido, como IntelliJ IDEA, Eclipse o VS Code.
 3. Ubicar el archivo `Main.java` dentro de la carpeta fuente (`src`).
 4. Compilar y ejecuta el proyecto.
