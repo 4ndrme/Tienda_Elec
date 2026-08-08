@@ -31,7 +31,6 @@ public class Producto {
         this.stock = stock;
     }
 
-    // CORRECCIÓN: El parámetro ahora es double, no float
     public void setPrecio(double precio) {
         this.precio = precio;
     }
