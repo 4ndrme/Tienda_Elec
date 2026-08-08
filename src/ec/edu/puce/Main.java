@@ -157,8 +157,8 @@ public class Main {
         for (Categoria cat : inventario) {
             for (Producto prod : cat.getProductos()) {
                 System.out.println(prod.getNombre() + "|" + cat.getNombre() + "|" +
-                        ", con un stock de " + prod.getStock() +
-                        ", un valor de $" + prod.getPrecio() + " por unidad");
+                        " con un stock de " + prod.getStock() +
+                        ", un valor de $" + prod.getPrecio() + " X unidad");
             }
         }
     }
